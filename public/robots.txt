@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://platform.gents.my.id/sitemap.xml
